@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DBSCAN Clustering</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>DBSCAN Clustering App</h1>
+            <p>Enter DBSCAN parameters to visualize clustering of noisy data (moons dataset).</p>
+            <form action="/result" method="post">
+                <label for="eps">Epsilon (eps):</label>
+                <input type="number" id="eps" name="eps" step="0.05" min="0.1" max="1.0" required>
+                <label for="min_samples">Min Samples:</label>
+                <input type="number" id="min_samples" name="min_samples" min="1" max="20" required>
+                <button type="submit">Cluster</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
